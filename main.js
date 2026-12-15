@@ -199,20 +199,30 @@ const CONFIG = {
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
       const ts = t / 1000;
+      // Soft diagonal streak that drifts across the grid; glyphs inside it glow and change.
+      const L = w * 0.8 + h * 0.6;
+      const streakPos = reduceMotion.matches ? 0.55 * L : (((ts * 0.04) % 1.5) - 0.25) * L;
+      const streakW = L * 0.1;
       for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
           const i = r * cols + c;
-          const v = heat[i];
-          if (v < 0.025) continue;
           let x = c * cell + cell / 2;
           let y = r * cell + cell / 2;
+          const hv = heat[i];
+          const du = (x * 0.8 + y * 0.6 - streakPos) / streakW;
+          let sv = 0;
+          if (du > -2.5 && du < 2.5) {
+            sv = Math.exp(-du * du) * (0.35 + 0.65 * (0.5 + 0.5 * Math.sin(ts * 2.4 + phase[i] * 2))) * 0.6;
+          }
+          const v = hv > sv ? hv : sv;
+          if (v < 0.025) continue;
 
           // gentle swirl around the pointer + per-glyph wobble
           if (pointer.active) {
             const dx = x - pointer.x, dy = y - pointer.y;
             const d = Math.hypot(dx, dy);
             if (d > 1 && d < 170) {
-              const k = (1 - d / 170) * 7 * v;
+              const k = (1 - d / 170) * 7 * hv;
               x += (-dy / d) * k;
               y += (dx / d) * k;
             }

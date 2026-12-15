@@ -173,10 +173,10 @@ a:hover { color: var(--gold-strong); }
 @keyframes scroll-dot { 0%, 100% { transform: translateY(0); opacity: 1; } 60% { transform: translateY(14px); opacity: 0.2; } }
 
 /* ---------- Sections ---------- */
-.section { padding-block: clamp(72px, 10vw, 128px); }
-.section--tight { padding-block: clamp(40px, 6vw, 72px); }
+.section { padding-block: clamp(44px, 6vw, 80px); }
+.section--tight { padding-block: clamp(24px, 3.5vw, 44px); }
 .section--alt { background: var(--bg-alt); border-block: 1px solid rgba(255, 255, 255, 0.04); }
-.section__head { margin-bottom: clamp(32px, 5vw, 56px); max-width: 720px; }
+.section__head { margin-bottom: clamp(24px, 3.5vw, 40px); max-width: 720px; }
 .section__intro { color: var(--muted); margin-top: 14px; margin-bottom: 0; }
 h2 { font-size: clamp(1.9rem, 4.2vw, 3rem); font-weight: 800; }
 h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
