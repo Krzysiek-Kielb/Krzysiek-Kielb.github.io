@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nie znaleziono strony – Krzysztof Kiełb</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0e0f0d">
+  <meta name="color-scheme" content="dark">
+  <!-- Self-contained on purpose: GitHub Pages serves this file for any missing path, at any depth,
+       so relative asset URLs would break. Only absolute Google Fonts URLs and inline data are used. -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0f0d'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23e6b94d' stroke-width='2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-size='26' font-weight='700' fill='%23e6b94d'%3EKK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Manrope:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#0e0f0d; --text:#f2efe6; --muted:#b0ada2; --gold:#e6b94d; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px;
+      background: radial-gradient(ellipse 60% 50% at 50% 40%, rgba(230,185,77,.09), transparent 70%), var(--bg);
+      color: var(--text); font: 1.0625rem/1.65 "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 520px; }
+    .code { font: 400 .8125rem/1 "JetBrains Mono", ui-monospace, Consolas, monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 0 0 16px; }
+    h1 { margin: 0 0 16px; font-size: clamp(2.2rem, 8vw, 3.6rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.05; }
+    p { margin: 0 0 28px; color: var(--muted); }
+    a.btn {
+      display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px;
+      background: var(--gold); color: #14130f; font-weight: 700; text-decoration: none;
+    }
+    a.btn:hover { background: #f3cc6b; }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">Błąd 404</p>
+    <h1>Nie znaleziono strony</h1>
+    <p>Ten adres nie istnieje albo został przeniesiony. Wróć na stronę główną.</p>
+    <a class="btn" id="home" href="/">Przejdź do strony głównej</a>
+  </main>
+  <script>
+    // On GitHub project pages (user.github.io/repo/...) the site root is "/<repo>/", otherwise "/".
+    (function () {
+      var base = "/";
+      if (/\.github\.io$/.test(location.hostname)) {
+        var first = location.pathname.split("/")[1];
+        if (first) base = "/" + first + "/";
+      }
+      document.getElementById("home").setAttribute("href", base);
+    })();
+  </script>
+</body>
+</html>

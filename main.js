@@ -1,11 +1,14 @@
 /* ==========================================================================
    QA portfolio – Krzysztof Kiełb
-   1) CONFIG – all contact values live here (PLACEHOLDERS, replace them).
+   1) SITE – site URL and all contact values live here (PLACEHOLDERS, replace them).
+      siteUrl is rewritten by scripts/set-domain.sh together with the canonical,
+      Open Graph, sitemap and robots files, so do not edit it by hand.
    2) Contact binding, scroll reveal, count-up, photo fallback.
    3) Hero canvas: faint monospace glyph grid that lights up around the cursor.
    ========================================================================== */
 
-const CONFIG = {
+const SITE = {
+  siteUrl: "https://example.com",                      // PLACEHOLDER (set with scripts/set-domain.sh)
   email: "hello@example.com",                          // PLACEHOLDER
   phone: "+48 000 000 000",                            // PLACEHOLDER
   linkedin: "https://linkedin.com/in/placeholder",     // PLACEHOLDER
@@ -22,7 +25,7 @@ const CONFIG = {
   function bindContacts() {
     document.querySelectorAll("[data-contact]").forEach((el) => {
       const key = el.dataset.contact;
-      const value = CONFIG[key];
+      const value = SITE[key];
       if (!value) return;
       if (el.tagName === "A") {
         if (key === "email") el.href = "mailto:" + value;
