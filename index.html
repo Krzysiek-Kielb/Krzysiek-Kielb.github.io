@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Krzysztof Kiełb – QA Engineer | testy manualne aplikacji webowych i mobilnych</title>
+  <meta name="description" content="Krzysztof Kiełb, QA Engineer z Nałęczowa. Ponad 5 lat testów manualnych aplikacji webowych, mobilnych i SaaS, doświadczenie PM-a oraz praca z agentami AI z weryfikacją wyników.">
+  <meta name="theme-color" content="#0e0f0d">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Krzysztof Kiełb – QA Engineer">
+  <meta property="og:description" content="Testuję aplikacje webowe i mobilne od 2020 roku. Rozumiem cały proces wytwarzania oprogramowania, bo prowadziłem też projekty jako PM.">
+  <!-- TODO: after deploying, replace with absolute URLs (https://<user>.github.io/<repo>/assets/og.png) so previews work everywhere. -->
+  <meta property="og:image" content="assets/og.png">
+  <meta property="og:image:alt" content="Krzysztof Kiełb – QA Engineer">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Krzysztof Kiełb – początek strony">
+        <span class="brand__mark" aria-hidden="true">KK</span>
+        <span class="brand__name">Krzysztof Kiełb</span>
+      </a>
+      <nav class="nav" aria-label="Główna nawigacja">
+        <ul>
+          <li><a href="#o-mnie">O mnie</a></li>
+          <li><a href="#projekty">Projekty</a></li>
+          <li><a href="#ai">Praca z AI</a></li>
+          <li><a href="#umiejetnosci">Umiejętności</a></li>
+          <li><a href="#doswiadczenie">Doświadczenie</a></li>
+        </ul>
+        <a class="btn btn--small btn--primary" href="#kontakt">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__shade" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <h1 id="hero-title" class="hero__title">Krzysztof Kiełb</h1>
+        <p class="hero__role">QA Engineer</p>
+        <p class="hero__lead">Testuję aplikacje webowe i mobilne od 2020 roku. Rozumiem cały proces wytwarzania oprogramowania, bo prowadziłem też projekty jako PM.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projekty">Zobacz projekty</a>
+          <a class="btn btn--ghost" href="#kontakt">Kontakt</a>
+          <!-- PLACEHOLDER: replace assets/cv.pdf with your real CV (same file name). -->
+          <a class="btn btn--text" href="assets/cv.pdf" download>Pobierz CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <a class="hero__scroll" href="#o-mnie" aria-label="Przewiń do sekcji O mnie"><span aria-hidden="true"></span></a>
+    </section>
+
+    <!-- 2. O MNIE -->
+    <section class="section" id="o-mnie" aria-labelledby="o-mnie-title">
+      <div class="container about">
+        <figure class="about__photo reveal">
+          <div class="photo" data-photo>
+            <span class="photo__fallback" aria-hidden="true">KK</span>
+            <!-- PLACEHOLDER: replace assets/photo.jpg with your photo (portrait, ~800x1000). If the file is missing, initials are shown. -->
+            <img src="assets/photo.jpg" alt="Krzysztof Kiełb, QA Engineer" width="480" height="600" loading="lazy" decoding="async">
+          </div>
+        </figure>
+        <div class="about__text reveal">
+          <p class="eyebrow"><span>02</span> O mnie</p>
+          <h2 id="o-mnie-title">Tester manualny, który patrzy na cały proces</h2>
+          <p>Moją główną specjalizacją są testy manualne. Od 2020 roku sprawdzam aplikacje webowe, mobilne i SaaS.</p>
+          <p>Na większych projektach pełniłem też rolę PM-a, dlatego patrzę na jakość od wymagań aż po wydanie.</p>
+          <p>Na co dzień pracuję z agentami AI (Claude Code), ale ich wynik traktuję jako punkt wyjścia do weryfikacji, a nie coś, czemu można ślepo ufać.</p>
+          <p class="about__meta"><span class="mono">Nałęczów, Polska</span><span class="mono">szukam ról QA manual</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. LICZBY -->
+    <section class="section section--tight" aria-labelledby="liczby-title">
+      <div class="container">
+        <h2 id="liczby-title" class="visually-hidden">Liczby</h2>
+        <ul class="stats reveal">
+          <li><span class="stats__num" data-count="5" data-suffix="+">5+</span><span class="stats__label">lat doświadczenia</span></li>
+          <li><span class="stats__num" data-count="17">17</span><span class="stats__label">projektów</span></li>
+          <li><span class="stats__num" data-count="500" data-suffix="+">500+</span><span class="stats__label">zgłoszonych błędów</span></li>
+          <li><span class="stats__num" data-count="1000" data-suffix="+">1000+</span><span class="stats__label">zadań przygotowanych dla zespołu deweloperskiego</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. PROJEKTY -->
+    <section class="section" id="projekty" aria-labelledby="projekty-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>04</span> Projekty</p>
+          <h2 id="projekty-title">Projekty, które testowałem</h2>
+          <p class="section__intro">Kliknij kartę, żeby zobaczyć kontekst, moją rolę i zakres testów.</p>
+        </div>
+
+        <div class="projects">
+
+          <!-- Ecom Revolution -->
+          <details class="card project reveal">
+            <summary>
+              <span class="project__type mono">Platforma web · e-commerce</span>
+              <h3>Ecom Revolution</h3>
+              <span class="project__short">Platforma dla przedsiębiorców e-commerce z gotowymi sklepami dropshippingowymi w abonamencie.</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <dl>
+                <div><dt>Kontekst</dt><dd>Dostęp w abonamencie do gotowych sklepów dropshippingowych, automatyczny zakup sklepu, płatności jednorazowe i cykliczne przez PayU, narzędzia AI do opisów produktów oraz system poleceń. Start w październiku 2023; do października 2024 ponad 50 000 zarejestrowanych użytkowników i ponad 10 000 sklepów.</dd></div>
+                <div><dt>Moja rola</dt><dd>Tester, częściowo PM.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Proces zakupu sklepu, płatności i subskrypcje PayU, migrację danych, logikę nagród w systemie poleceń.</dd></div>
+                <div><dt>Wyzwanie</dt><dd>Migracja kilku tysięcy użytkowników ze starego systemu bez przerwy w działaniu usługi.</dd></div>
+              </dl>
+              <!-- TODO: add one real example bug here (title, how it was found, impact, how it was fixed). Do not invent. -->
+            </div>
+          </details>
+
+          <!-- Gatework -->
+          <details class="card project reveal">
+            <summary>
+              <span class="project__type mono">Aplikacja web mobile-first · rekrutacja</span>
+              <h3>Gatework</h3>
+              <span class="project__short">Platforma łącząca pracowników z Gruzji, Armenii i innych krajów z pracodawcami w Polsce.</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <dl>
+                <div><dt>Kontekst</dt><dd>Aplikacja mobile-first z subskrypcjami Stripe, czatem z automatycznym tłumaczeniem i udostępnianiem dokumentów, filtrami (zawód, lokalizacja, stawka godzinowa, zakwaterowanie) i czterema językami interfejsu. Zespół: sześciu deweloperów, projektant UI/UX i jeden tester (ja), około 8 miesięcy.</dd></div>
+                <div><dt>Moja rola</dt><dd>Tester.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Subskrypcje Stripe i blokowanie funkcji premium, wersje językowe i układ stron, kombinacje filtrów, stany wygasania ofert, weryfikację pracodawców, widoki mobilne.</dd></div>
+                <div><dt>Wyzwanie</dt><dd>Kombinacje filtrów, cztery wersje językowe i stany ofert sprawdzane na widokach mobilnych.</dd></div>
+              </dl>
+              <!-- TODO: add one real example bug here (e.g. from filters, subscriptions or language versions). Do not invent. -->
+            </div>
+          </details>
+
+          <!-- Plishka -->
+          <details class="card project reveal">
+            <summary>
+              <span class="project__type mono">Aplikacja mobilna · iOS i Android</span>
+              <h3>Plishka</h3>
+              <span class="project__short">Aplikacja do zarządzania energią w domu, stworzona dla firmy energetycznej.</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <dl>
+                <div><dt>Kontekst</dt><dd>Przegląd przepływu energii między panelami słonecznymi, siecią, magazynem energii, domem i samochodem; stan baterii; raporty dzienne, tygodniowe i miesięczne; powiadomienia push; objaśnienia trybu wyspowego. Aplikacja towarzyszy aplikacji webowej i korzysta z tego samego backendu.</dd></div>
+                <div><dt>Moja rola</dt><dd>Tester.</dd></div>
+                <div><dt>Co testowałem</dt><dd>iOS i Android na fizycznych urządzeniach, raporty, powiadomienia push, tryb wyspowy.</dd></div>
+                <div><dt>Wyzwanie</dt><dd>Raporty, powiadomienia i tryb wyspowy sprawdzane na fizycznych urządzeniach z iOS i Androidem.</dd></div>
+              </dl>
+              <!-- TODO: add one real example bug here (e.g. a push notification or platform-specific issue). Do not invent. -->
+            </div>
+          </details>
+
+          <!-- Znani Architekci -->
+          <details class="card project reveal">
+            <summary>
+              <span class="project__type mono">Serwis web · katalog</span>
+              <h3>Znani Architekci</h3>
+              <span class="project__short">Katalog architektów zbudowany w ramach podwykonawstwa.</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <dl>
+                <div><dt>Kontekst</dt><dd>Wyszukiwarka z filtrami, konta użytkowników, strefa architekta oraz formularz kontaktowy ze zgodami.</dd></div>
+                <div><dt>Moja rola</dt><dd>PM i tester.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Wyszukiwanie i filtry, rejestrację i logowanie, walidację formularzy i zgody.</dd></div>
+                <div><dt>Wyzwanie</dt><dd>Walidacja formularzy i zgód oraz filtry wyszukiwarki w projekcie, w którym byłem jednocześnie PM-em i testerem.</dd></div>
+              </dl>
+              <p class="project__link"><a href="https://znaniarchitekci.pl" target="_blank" rel="noopener noreferrer">znaniarchitekci.pl <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
+              <!-- TODO: add one real example bug here (e.g. a form validation or consent issue). Do not invent. -->
+            </div>
+          </details>
+
+          <!-- Cosmetics app -->
+          <details class="card project reveal">
+            <summary>
+              <span class="project__type mono">Własny projekt · praca z agentem AI</span>
+              <h3>Aplikacja do analizy bezpieczeństwa składników kosmetyków</h3>
+              <span class="project__short">Projekt, który prowadzę sam: od wymagań po wdrożenie, z agentem AI piszącym kod i testy.</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <dl>
+                <div><dt>Kontekst</dt><dd>Własny projekt, który prowadzę samodzielnie od wymagań (Jira, Confluence) do wdrożenia. Kod i testy pisze agent AI (Claude Code).</dd></div>
+                <div><dt>Moja rola</dt><dd>Wymagania, testy manualne dostarczonych funkcji, czytanie raportów z testów agenta, zlecanie poprawek oraz dodatkowy przegląd kodu wykonywany przez drugiego agenta.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Każdą dostarczoną funkcję ręcznie, niezależnie od tego, co zgłasza raport agenta.</dd></div>
+                <div><dt>Wyzwanie</dt><dd>Weryfikacja pracy agenta, który sam pisze kod i testy: jego raport jest dla mnie punktem wyjścia, nie dowodem.</dd></div>
+              </dl>
+              <!-- TODO: add one real example where the agent's report did not match manual testing. Do not invent. -->
+            </div>
+          </details>
+
+          <!-- Playwright -->
+          <details class="card project reveal">
+            <summary>
+              <span class="project__type mono">Automatyzacja · poziom podstawowy</span>
+              <h3>Testy E2E w Playwright + TypeScript</h3>
+              <span class="project__short">Automatyzacja procesu rezerwacji konsultacji, zbudowana z agentem AI i sprawdzona przeze mnie.</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <dl>
+                <div><dt>Kontekst</dt><dd>Testy end-to-end procesu rezerwacji konsultacji. Zostały napisane z agentem AI, a ja je przeglądam i weryfikuję.</dd></div>
+                <div><dt>Moja rola</dt><dd>Autor scenariuszy i recenzent wyników.</dd></div>
+                <div><dt>Poziom</dt><dd>Podstawy. Dopiero rozwijam się w automatyzacji i nie przedstawiam tego jako mojej głównej specjalizacji.</dd></div>
+              </dl>
+              <p class="project__link"><a href="https://github.com/Krzysiek-Kielb/e2e-portfolio" target="_blank" rel="noopener noreferrer">Repozytorium na GitHubie <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
+            </div>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. JAK PRACUJĘ Z AI -->
+    <section class="section section--alt" id="ai" aria-labelledby="ai-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>05</span> Jak pracuję z AI</p>
+          <h2 id="ai-title">Agent pisze, ja weryfikuję i decyduję.</h2>
+          <p class="section__intro">Pięć kroków, które powtarzam przy każdej funkcji.</p>
+        </div>
+        <ol class="flow">
+          <li class="flow__step reveal">
+            <span class="flow__num mono" aria-hidden="true">1</span>
+            <span class="flow__actor mono">Ja</span>
+            <h3>Definiuję wymaganie</h3>
+            <p>Opisuję wymaganie i kryteria akceptacji, zanim cokolwiek powstanie.</p>
+          </li>
+          <li class="flow__step flow__step--agent reveal">
+            <span class="flow__num mono" aria-hidden="true">2</span>
+            <span class="flow__actor mono">Agent</span>
+            <h3>Planuje i pisze</h3>
+            <p>Agent planuje rozwiązanie oraz pisze kod i testy.</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono" aria-hidden="true">3</span>
+            <span class="flow__actor mono">Ja</span>
+            <h3>Czytam raport i testuję</h3>
+            <p>Czytam raport agenta i sprawdzam wynik ręcznie.</p>
+          </li>
+          <li class="flow__step reveal">
+            <span class="flow__num mono" aria-hidden="true">4</span>
+            <span class="flow__actor mono">Ja</span>
+            <h3>Zlecam poprawki</h3>
+            <p>Zlecam poprawki i testuję ponownie, aż wynik spełnia kryteria.</p>
+          </li>
+          <li class="flow__step flow__step--agent reveal">
+            <span class="flow__num mono" aria-hidden="true">5</span>
+            <span class="flow__actor mono">Drugi agent</span>
+            <h3>Przegląda kod</h3>
+            <p>Dodatkowy przegląd kodu robi drugi agent.</p>
+          </li>
+        </ol>
+        <p class="flow__note reveal">Ocena jakości kodu nie jest moją specjalizacją, dlatego przegląd robi drugi agent. Ja odpowiadam za wymagania, testy i decyzję, czy wynik jest wystarczająco dobry.</p>
+      </div>
+    </section>
+
+    <!-- 6. JAK TESTUJĘ -->
+    <section class="section" id="jak-testuje" aria-labelledby="jak-testuje-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>06</span> Jak testuję</p>
+          <h2 id="jak-testuje-title">Moje podejście do testowania</h2>
+        </div>
+        <ul class="grid grid--3">
+          <li class="card reveal">
+            <h3>Testy eksploracyjne i regresyjne</h3>
+            <p>Łączę swobodne eksplorowanie funkcji z powtarzalnymi testami regresyjnymi.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Przypadki testowe i kryteria akceptacji</h3>
+            <p>Piszę przypadki testowe i kryteria akceptacji, żeby wszyscy wiedzieli, co znaczy „działa”.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Czytelne zgłoszenia błędów</h3>
+            <p>Tytuł, środowisko, kroki, wynik oczekiwany i faktyczny, priorytet oraz załączniki.</p>
+          </li>
+          <li class="card reveal">
+            <h3>API, SQL i DevTools</h3>
+            <p>Sprawdzam API w Postmanie, używam podstaw SQL i analizuję ruch sieciowy w Chrome DevTools.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Testy mobilne</h3>
+            <p>Fizyczne urządzenia, emulatory i TestFlight.</p>
+          </li>
+          <li class="card reveal">
+            <h3>Retesty po poprawkach</h3>
+            <p>Każdą poprawkę sprawdzam ponownie, zanim zamknę zgłoszenie.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 7. UMIEJĘTNOŚCI -->
+    <section class="section section--alt" id="umiejetnosci" aria-labelledby="umiejetnosci-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>07</span> Umiejętności</p>
+          <h2 id="umiejetnosci-title">Umiejętności i uczciwy poziom</h2>
+        </div>
+        <div class="skills">
+          <div class="skills__group skills__group--top reveal">
+            <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Biegle</h3>
+            <ul class="chips">
+              <li>Testy manualne i eksploracyjne</li>
+              <li>Scenariusze i przypadki testowe</li>
+              <li>Raportowanie błędów</li>
+              <li>Testy regresyjne i UAT</li>
+              <li>Jira</li>
+              <li>ClickUp</li>
+              <li>Confluence</li>
+              <li>Agile</li>
+            </ul>
+          </div>
+          <div class="skills__group skills__group--mid reveal">
+            <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Dobrze</h3>
+            <ul class="chips">
+              <li>Testy mobilne (Android/iOS, TestFlight)</li>
+              <li>Postman / REST API</li>
+              <li>Chrome DevTools</li>
+              <li>Praca z agentami AI (Claude Code)</li>
+            </ul>
+          </div>
+          <div class="skills__group skills__group--base reveal">
+            <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Podstawy</h3>
+            <ul class="chips">
+              <li>SQL</li>
+              <li>Playwright</li>
+              <li>TypeScript</li>
+              <li>Cypress</li>
+              <li>Git / GitHub</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. DOŚWIADCZENIE -->
+    <section class="section" id="doswiadczenie" aria-labelledby="doswiadczenie-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>08</span> Doświadczenie</p>
+          <h2 id="doswiadczenie-title">Doświadczenie zawodowe</h2>
+        </div>
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <p class="timeline__date mono">08.2023 – 05.2026</p>
+            <h3>Project Manager | QA Engineer</h3>
+            <p class="timeline__org">Geeknauts</p>
+            <p>Testy manualne aplikacji webowych, mobilnych i SaaS oraz prowadzenie projektów jako PM.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="timeline__date mono">01.2021 – 08.2023</p>
+            <h3>QA Engineer</h3>
+            <p class="timeline__org">Geeknauts</p>
+            <p>Testy manualne, przypadki testowe i zgłaszanie błędów w zespole deweloperskim.</p>
+          </li>
+          <li class="timeline__item reveal">
+            <p class="timeline__date mono">09.2020 – 01.2021</p>
+            <h3>QA Engineer</h3>
+            <p class="timeline__org">StudentNews.pl</p>
+            <p>Testy manualne i zgłaszanie błędów.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 9. REKOMENDACJA -->
+    <section class="section section--alt" id="rekomendacja" aria-labelledby="rekomendacja-title">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>09</span> Rekomendacja</p>
+          <h2 id="rekomendacja-title">Co mówi współpracownik</h2>
+        </div>
+        <figure class="quote reveal">
+          <blockquote lang="en">
+            <p>I had the pleasure of working with Krzysztof for 3 years, and I wholeheartedly recommend him as an outstanding QA Specialist. Krzysztof stands out for his exceptional attention to detail—he consistently caught critical bugs and subtle edge cases long before the code hit production. He prepared every issue report clearly and precisely, and whenever any doubts arose, he was always there to clarify requirements and keep things moving forward.</p>
+            <p>Beyond standard testing, Krzysztof excels in roles requiring a broader perspective and coordination. During a key integration project, he successfully combined the roles of QA and PM, serving as an effective communication hub between the client, the development team, and an external expert. He is not only a thorough and reliable Quality Engineer, but also a great team player who makes working under tight deadlines a breeze—thanks in no small part to his fantastic sense of humor. Any team would be lucky to have him!</p>
+          </blockquote>
+          <figcaption>
+            <strong>Maciej Małek</strong>, Software Developer
+            <span class="quote__sub">współpracował ze mną w tym samym zespole</span>
+            <!-- PLACEHOLDER: LinkedIn URL is set in CONFIG.recommendationLinkedin (main.js). -->
+            <a href="#" data-contact="recommendationLinkedin" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 10. KURSY I JĘZYKI -->
+    <section class="section section--tight" id="kursy" aria-labelledby="kursy-title">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>10</span> Kursy i języki</p>
+          <h2 id="kursy-title">Kursy i języki</h2>
+        </div>
+        <div class="grid grid--2">
+          <div class="card reveal">
+            <h3>Software Development Academy</h3>
+            <p>Kurs Manual Tester <span class="tag">ukończony</span></p>
+          </div>
+          <div class="card reveal">
+            <h3>Języki</h3>
+            <p>Polski (ojczysty), angielski na poziomie A2.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. DODATKOWO -->
+    <section class="section section--tight" id="dodatkowo" aria-labelledby="dodatkowo-title">
+      <div class="container">
+        <aside class="side reveal">
+          <p class="eyebrow"><span>11</span> Dodatkowo</p>
+          <h2 id="dodatkowo-title" class="side__title">1page.click</h2>
+          <p>Poza testowaniem prowadzę 1page.click: buduję proste strony internetowe dla lokalnych firm.</p>
+          <p><a href="https://1page.click" target="_blank" rel="noopener noreferrer">1page.click <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 12. KONTAKT -->
+    <section class="section contact" id="kontakt" aria-labelledby="kontakt-title">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <p class="eyebrow"><span>12</span> Kontakt</p>
+          <h2 id="kontakt-title">Porozmawiajmy</h2>
+          <p class="section__intro">Szukam ról na stanowisku QA manual. Napisz do mnie, chętnie opowiem o projektach.</p>
+        </div>
+        <div class="contact__actions reveal">
+          <!-- PLACEHOLDER values live in CONFIG at the top of main.js. -->
+          <a class="btn btn--primary" href="#" data-contact="email">Napisz e-mail</a>
+        </div>
+        <ul class="contact__list reveal">
+          <li><span class="contact__label mono">E-mail</span><a href="#" data-contact="email" data-contact-text></a></li>
+          <li><span class="contact__label mono">Telefon</span><a href="#" data-contact="phone" data-contact-text></a></li>
+          <li><span class="contact__label mono">LinkedIn</span><a href="#" data-contact="linkedin" data-contact-text target="_blank" rel="noopener noreferrer"></a></li>
+          <li><span class="contact__label mono">GitHub</span><a href="#" data-contact="github" data-contact-text target="_blank" rel="noopener noreferrer"></a></li>
+        </ul>
+        <noscript><p class="contact__noscript">Dane kontaktowe wymagają włączonego JavaScriptu.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© Krzysztof Kiełb · QA Engineer · Nałęczów</p>
+      <a href="#top">Na górę <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
