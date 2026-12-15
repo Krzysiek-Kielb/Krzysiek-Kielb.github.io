@@ -82,7 +82,7 @@
           <p>Moją główną specjalizacją są testy manualne. Od 2020 roku sprawdzam aplikacje webowe, mobilne i SaaS.</p>
           <p>Na większych projektach pełniłem też rolę PM-a, dlatego patrzę na jakość od wymagań aż po wydanie.</p>
           <p>Na co dzień pracuję z agentami AI (Claude Code), ale ich wynik traktuję jako punkt wyjścia do weryfikacji, a nie coś, czemu można ślepo ufać.</p>
-          <p class="about__meta"><span class="mono">Nałęczów, Polska</span><span class="mono">szukam ról QA manual</span></p>
+          <p class="about__meta"><span class="mono">Nałęczów, Polska</span><span class="mono">szukam ról: QA manual, junior QA automation (z AI)</span></p>
         </div>
       </div>
     </section>
@@ -92,10 +92,10 @@
       <div class="container">
         <h2 id="liczby-title" class="visually-hidden">Liczby</h2>
         <ul class="stats reveal">
-          <li><span class="stats__num" data-count="5" data-suffix="+">5+</span><span class="stats__label">lat doświadczenia</span></li>
-          <li><span class="stats__num" data-count="17">17</span><span class="stats__label">projektów</span></li>
-          <li><span class="stats__num" data-count="500" data-suffix="+">500+</span><span class="stats__label">zgłoszonych błędów</span></li>
-          <li><span class="stats__num" data-count="1000" data-suffix="+">1000+</span><span class="stats__label">zadań przygotowanych dla zespołu deweloperskiego</span></li>
+          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="5" data-suffix="+">5+</span><span class="stats__label">lat doświadczenia</span></li>
+          <li><span class="stats__pre" aria-hidden="true">&nbsp;</span><span class="stats__num" data-count="17">17</span><span class="stats__label">projektów</span></li>
+          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="500" data-suffix="+">500+</span><span class="stats__label">zgłoszonych błędów</span></li>
+          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="1000" data-suffix="+">1000+</span><span class="stats__label">zadań przygotowanych dla zespołu deweloperskiego</span></li>
         </ul>
       </div>
     </section>
@@ -199,8 +199,8 @@
             <div class="project__body">
               <dl>
                 <div><dt>Kontekst</dt><dd>Własny projekt, który prowadzę samodzielnie od wymagań (Jira, Confluence) do wdrożenia. Kod i testy pisze agent AI (Claude Code).</dd></div>
-                <div><dt>Moja rola</dt><dd>Wymagania, testy manualne dostarczonych funkcji, czytanie raportów z testów agenta, zlecanie poprawek oraz dodatkowy przegląd kodu wykonywany przez drugiego agenta.</dd></div>
-                <div><dt>Co testowałem</dt><dd>Każdą dostarczoną funkcję ręcznie, niezależnie od tego, co zgłasza raport agenta.</dd></div>
+                <!-- NOTE: role wording is neutral until you confirm whether you test features manually in this project. -->
+                <div><dt>Moja rola</dt><dd>Odpowiadam za wymagania, kryteria akceptacji i decyzję, czy wynik jest wystarczająco dobry; kod i testy pisze agent AI.</dd></div>
                 <div><dt>Wyzwanie</dt><dd>Weryfikacja pracy agenta, który sam pisze kod i testy: jego raport jest dla mnie punktem wyjścia, nie dowodem.</dd></div>
               </dl>
               <!-- TODO: add one real example where the agent's report did not match manual testing. Do not invent. -->
@@ -235,7 +235,8 @@
         <div class="section__head reveal">
           <p class="eyebrow"><span>05</span> Jak pracuję z AI</p>
           <h2 id="ai-title">Agent pisze, ja weryfikuję i decyduję.</h2>
-          <p class="section__intro">Pięć kroków, które powtarzam przy każdej funkcji.</p>
+          <p class="section__intro">Tak pracuję w swoich projektach: w aplikacji do analizy bezpieczeństwa składników kosmetyków i przy testach E2E w Playwright.</p>
+          <!-- TODO: add one concrete example of a mistake the agent made that you caught (what it was, how you found it). Do not invent. -->
         </div>
         <ol class="flow">
           <li class="flow__step reveal">
@@ -253,8 +254,9 @@
           <li class="flow__step reveal">
             <span class="flow__num mono" aria-hidden="true">3</span>
             <span class="flow__actor mono">Ja</span>
-            <h3>Czytam raport i testuję</h3>
-            <p>Czytam raport agenta i sprawdzam wynik ręcznie.</p>
+            <!-- NOTE: keep this step in line with what you really do (manual checks vs. checking the agent's reports). Neutral wording until confirmed. -->
+            <h3>Weryfikuję wynik</h3>
+            <p>Czytam raport agenta i sprawdzam, czy wynik spełnia kryteria akceptacji.</p>
           </li>
           <li class="flow__step reveal">
             <span class="flow__num mono" aria-hidden="true">4</span>
@@ -269,7 +271,7 @@
             <p>Dodatkowy przegląd kodu robi drugi agent.</p>
           </li>
         </ol>
-        <p class="flow__note reveal">Ocena jakości kodu nie jest moją specjalizacją, dlatego przegląd robi drugi agent. Ja odpowiadam za wymagania, testy i decyzję, czy wynik jest wystarczająco dobry.</p>
+        <p class="flow__note reveal">Ocena jakości kodu nie jest moją specjalizacją, dlatego przegląd robi drugi agent. Ja odpowiadam za wymagania, kryteria akceptacji i decyzję, czy wynik jest wystarczająco dobry.</p>
       </div>
     </section>
 
@@ -294,8 +296,8 @@
             <p>Tytuł, środowisko, kroki, wynik oczekiwany i faktyczny, priorytet oraz załączniki.</p>
           </li>
           <li class="card reveal">
-            <h3>API, SQL i DevTools</h3>
-            <p>Sprawdzam API w Postmanie, używam podstaw SQL i analizuję ruch sieciowy w Chrome DevTools.</p>
+            <h3>DevTools, API i SQL</h3>
+            <p>Ruch sieciowy analizuję w Chrome DevTools. Znam podstawy testowania API w Postmanie i podstawy SQL.</p>
           </li>
           <li class="card reveal">
             <h3>Testy mobilne</h3>
@@ -317,37 +319,31 @@
           <h2 id="umiejetnosci-title">Umiejętności i uczciwy poziom</h2>
         </div>
         <div class="skills">
-          <div class="skills__group skills__group--top reveal">
-            <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Biegle</h3>
-            <ul class="chips">
-              <li>Testy manualne i eksploracyjne</li>
-              <li>Scenariusze i przypadki testowe</li>
-              <li>Raportowanie błędów</li>
-              <li>Testy regresyjne i UAT</li>
-              <li>Jira</li>
-              <li>ClickUp</li>
-              <li>Confluence</li>
-              <li>Agile</li>
-            </ul>
-          </div>
           <div class="skills__group skills__group--mid reveal">
-            <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Dobrze</h3>
+            <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Znam dobrze</h3>
             <ul class="chips">
-              <li>Testy mobilne (Android/iOS, TestFlight)</li>
-              <li>Postman / REST API</li>
+              <li>Testy manualne i eksploracyjne (web, mobile)</li>
+              <li>Scenariusze i przypadki testowe, kryteria akceptacji</li>
+              <li>Raportowanie błędów, retesty</li>
+              <li>Testy regresyjne, smoke, UAT</li>
+              <li>Testy mobilne (urządzenia fizyczne Android i iOS, emulatory, TestFlight)</li>
+              <li>Testowanie integracji i płatności (Stripe, PayU)</li>
+              <li>Jira, ClickUp, Confluence</li>
               <li>Chrome DevTools</li>
-              <li>Praca z agentami AI (Claude Code)</li>
+              <li>Praca w zespole Agile</li>
             </ul>
           </div>
           <div class="skills__group skills__group--base reveal">
             <h3><span class="level" aria-hidden="true"><i></i><i></i><i></i></span>Podstawy</h3>
             <ul class="chips">
+              <li>Postman i testy REST API</li>
               <li>SQL</li>
               <li>Playwright</li>
               <li>TypeScript</li>
               <li>Cypress</li>
-              <li>Git / GitHub</li>
+              <li>Git i GitHub</li>
               <li>GitHub Actions</li>
+              <li>Praca z agentami AI (w projektach własnych)</li>
             </ul>
           </div>
         </div>
