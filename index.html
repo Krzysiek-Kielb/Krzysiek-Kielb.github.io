@@ -92,10 +92,10 @@
       <div class="container">
         <h2 id="liczby-title" class="visually-hidden">Liczby</h2>
         <ul class="stats reveal">
-          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="5" data-suffix="+">5+</span><span class="stats__label">lat doświadczenia</span></li>
+          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="5" data-suffix="">5</span><span class="stats__label">lat doświadczenia</span></li>
           <li><span class="stats__pre" aria-hidden="true">&nbsp;</span><span class="stats__num" data-count="17">17</span><span class="stats__label">projektów</span></li>
-          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="500" data-suffix="+">500+</span><span class="stats__label">zgłoszonych błędów</span></li>
-          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="1000" data-suffix="+">1000+</span><span class="stats__label">zadań przygotowanych dla zespołu deweloperskiego</span></li>
+          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="500" data-suffix="">500</span><span class="stats__label">zgłoszonych błędów</span></li>
+          <li><span class="stats__pre">ponad</span><span class="stats__num" data-count="1000" data-suffix="">1000</span><span class="stats__label">zadań przygotowanych dla zespołu deweloperskiego</span></li>
         </ul>
       </div>
     </section>
@@ -193,15 +193,15 @@
             <summary>
               <span class="project__type mono">Własny projekt · praca z agentem AI</span>
               <h3>Aplikacja do analizy bezpieczeństwa składników kosmetyków</h3>
-              <span class="project__short">Projekt, który prowadzę sam: od wymagań po wdrożenie, z agentem AI piszącym kod i testy.</span>
+              <span class="project__short">Projekt, który prowadzę sam: od wymagań po wdrożenie, z agentem AI piszącym kod.</span>
               <span class="project__toggle" aria-hidden="true"></span>
             </summary>
             <div class="project__body">
               <dl>
-                <div><dt>Kontekst</dt><dd>Własny projekt, który prowadzę samodzielnie od wymagań (Jira, Confluence) do wdrożenia. Kod i testy pisze agent AI (Claude Code).</dd></div>
+                <div><dt>Kontekst</dt><dd>Własny projekt, który prowadzę samodzielnie od wymagań (Jira, Confluence) do wdrożenia. Kod pisze agent AI (Claude Code).</dd></div>
                 <!-- NOTE: role wording is neutral until you confirm whether you test features manually in this project. -->
-                <div><dt>Moja rola</dt><dd>Odpowiadam za wymagania, kryteria akceptacji i decyzję, czy wynik jest wystarczająco dobry; kod i testy pisze agent AI.</dd></div>
-                <div><dt>Wyzwanie</dt><dd>Weryfikacja pracy agenta, który sam pisze kod i testy: jego raport jest dla mnie punktem wyjścia, nie dowodem.</dd></div>
+                <div><dt>Moja rola</dt><dd>Odpowiadam za wymagania i kryteria akceptacji, ręcznie sprawdzam to, czego agent nie przetestuje (np. rejestrację i reset hasła) oraz decyduję, czy wynik jest wystarczająco dobry. Kod pisze agent AI.</dd></div>
+                <div><dt>Wyzwanie</dt><dd>Weryfikacja pracy agenta, który sam pisze kod: jego raport jest dla mnie punktem wyjścia, nie dowodem.</dd></div>
               </dl>
               <!-- TODO: add one real example where the agent's report did not match manual testing. Do not invent. -->
             </div>
@@ -249,14 +249,14 @@
             <span class="flow__num mono" aria-hidden="true">2</span>
             <span class="flow__actor mono">Agent</span>
             <h3>Planuje i pisze</h3>
-            <p>Agent planuje rozwiązanie oraz pisze kod i testy.</p>
+            <p>Agent planuje rozwiązanie i pisze kod lub testy.</p>
           </li>
           <li class="flow__step reveal">
             <span class="flow__num mono" aria-hidden="true">3</span>
             <span class="flow__actor mono">Ja</span>
             <!-- NOTE: keep this step in line with what you really do (manual checks vs. checking the agent's reports). Neutral wording until confirmed. -->
-            <h3>Weryfikuję wynik</h3>
-            <p>Czytam raport agenta i sprawdzam, czy wynik spełnia kryteria akceptacji.</p>
+            <h3>Czytam raport i testuję</h3>
+            <p>Czytam raport z wdrożenia funkcjonalności, a ręcznie sprawdzam to, czego agent nie przetestuje, np. rejestrację i reset hasła.</p>
           </li>
           <li class="flow__step reveal">
             <span class="flow__num mono" aria-hidden="true">4</span>
