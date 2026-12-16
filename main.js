@@ -342,28 +342,7 @@ const SITE = {
     else schedule();
   }
 
-  /* ---------- "Pokaż więcej" expander for long quotes (visible on small screens only, see CSS) ---------- */
-  function initQuotes() {
-    document.querySelectorAll("[data-quote]").forEach((fig) => {
-      const bq = fig.querySelector("blockquote");
-      if (!bq) return;
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "quote__more";
-      btn.textContent = "Pokaż więcej";
-      btn.setAttribute("aria-expanded", "false");
-      btn.setAttribute("aria-controls", bq.id);
-      btn.addEventListener("click", () => {
-        const open = fig.classList.toggle("is-open");
-        btn.textContent = open ? "Pokaż mniej" : "Pokaż więcej";
-        btn.setAttribute("aria-expanded", String(open));
-      });
-      bq.after(btn);
-    });
-  }
-
   bindContacts();
-  initQuotes();
   initPhoto();
   initReveal();
   initCounters();

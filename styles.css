@@ -268,6 +268,9 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
 .project dt { font-family: var(--mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--gold); margin-bottom: 4px; }
 .project dd { margin: 0; color: var(--text); font-size: 1rem; }
 .project__link { margin: 20px 0 0; }
+.recommendation blockquote { margin: 20px 0 0; }
+.recommendation blockquote p { color: var(--text); font-size: 1rem; }
+.recommendation blockquote p:last-child { margin-bottom: 0; }
 
 /* ---------- AI flow ---------- */
 .flow { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; counter-reset: step; position: relative; }
@@ -312,18 +315,6 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
 .timeline__date { color: var(--gold); margin-bottom: 6px; }
 .timeline__org { color: var(--text); font-weight: 600; margin: 4px 0 8px; }
 .timeline__item p:last-child { color: var(--muted); margin-bottom: 0; max-width: 60ch; }
-
-/* ---------- Quote ---------- */
-.quote { margin: 0; padding: clamp(24px, 4vw, 44px); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); position: relative; }
-.quote::before { content: "“"; position: absolute; top: 4px; left: 24px; font-size: 5rem; line-height: 1; color: rgba(var(--gold-rgb), 0.5); font-family: Georgia, serif; }
-.quote blockquote { margin: 24px 0 0; font-size: 1.0625rem; }
-.quote blockquote p { color: var(--text); }
-.quote figcaption { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); }
-.quote figcaption strong { color: var(--text); }
-.quotes { display: grid; gap: 20px; }
-.quote__more { display: none; margin-top: 12px; padding: 6px 0; background: none; border: 0; color: var(--gold); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-.quote__more:hover { color: var(--gold-strong); }
-.quote__sub { display: block; margin: 2px 0 8px; font-size: 0.9375rem; }
 
 /* ---------- Timeline milestone (course) ---------- */
 .timeline__item--milestone h3 { font-size: 1.05rem; color: var(--muted); }
@@ -378,8 +369,6 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
   .skills__group { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {
-  .js .quote:not(.is-open) blockquote { max-height: 11.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
-  .js .quote__more { display: inline-block; }
   body { font-size: 1rem; }
   .grid--3, .grid--2 { grid-template-columns: 1fr; }
   .brand__name { font-size: 0.95rem; }

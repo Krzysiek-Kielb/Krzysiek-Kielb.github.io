@@ -395,35 +395,45 @@
 
     <!-- 9. REKOMENDACJE -->
     <section class="section section--alt" id="rekomendacje" aria-labelledby="rekomendacje-title">
-      <div class="container container--narrow">
+      <div class="container">
         <div class="section__head reveal">
           <p class="eyebrow"><span>09</span> Rekomendacje</p>
           <h2 id="rekomendacje-title">Co mówią współpracownicy</h2>
         </div>
-        <div class="quotes">
-          <figure class="quote reveal" data-quote>
-            <blockquote lang="pl" id="quote-pabian">
+        <!-- Reuses the project card component (native <details>) and its .projects grid. -->
+        <div class="projects">
+          <details class="card project recommendation reveal">
+            <summary>
+              <span class="project__type mono">CEO Geeknauts · bezpośredni przełożony</span>
+              <h3>Piotr Pabian</h3>
+              <span class="project__short" lang="pl">„Krzysztof bardzo dobrze sprawdza się w obszarze QA. Jest dokładny, systematyczny i potrafi spojrzeć na produkt oczami użytkownika.”</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <blockquote lang="pl">
               <p>Miałem przyjemność współpracować z Krzysztofem w Geeknauts. Krzysztof bardzo dobrze sprawdza się w obszarze QA. Jest dokładny, systematyczny i potrafi spojrzeć na produkt oczami użytkownika. Dodatkowym atutem Krzysztofa jest świetna atmosfera pracy, którą szerzy w zespole. :)</p>
               <p>Doświadczenie w prowadzeniu projektów daje mu dodatkowy atut: rozumie szerszy kontekst, wie, co jest najważniejsze dla klienta i potrafi sensownie ustalić priorytety testów przed wdrożeniem. Do tego jest komunikatywny, odpowiedzialny i można na nim polegać.</p>
               <p>Polecam Krzysztofa na stanowisko QA / testera.</p>
             </blockquote>
-            <figcaption>
-              <strong>Piotr Pabian</strong>, CEO Geeknauts
-              <span class="quote__sub">bezpośredni przełożony</span>
-              <a href="#" data-contact="recommendationsUrl" target="_blank" rel="noopener noreferrer">Zobacz na LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a>
-            </figcaption>
-          </figure>
-          <figure class="quote reveal" data-quote>
-            <blockquote lang="en" id="quote-malek">
+              <p class="project__link"><a href="#" data-contact="recommendationsUrl" target="_blank" rel="noopener noreferrer">Zobacz na LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
+            </div>
+          </details>
+
+          <details class="card project recommendation reveal">
+            <summary>
+              <span class="project__type mono">Software Developer · współpracownik z zespołu</span>
+              <h3>Maciej Małek</h3>
+              <span class="project__short" lang="en">“He consistently caught critical bugs and subtle edge cases long before the code hit production.”</span>
+              <span class="project__toggle" aria-hidden="true"></span>
+            </summary>
+            <div class="project__body">
+              <blockquote lang="en">
               <p>I had the pleasure of working with Krzysztof for 3 years, and I wholeheartedly recommend him as an outstanding QA Specialist. Krzysztof stands out for his exceptional attention to detail—he consistently caught critical bugs and subtle edge cases long before the code hit production. He prepared every issue report clearly and precisely, and whenever any doubts arose, he was always there to clarify requirements and keep things moving forward.</p>
               <p>Beyond standard testing, Krzysztof excels in roles requiring a broader perspective and coordination. During a key integration project, he successfully combined the roles of QA and PM, serving as an effective communication hub between the client, the development team, and an external expert. He is not only a thorough and reliable Quality Engineer, but also a great team player who makes working under tight deadlines a breeze—thanks in no small part to his fantastic sense of humor. Any team would be lucky to have him!</p>
             </blockquote>
-            <figcaption>
-              <strong>Maciej Małek</strong>, Software Developer
-              <span class="quote__sub">kolega z zespołu</span>
-              <a href="#" data-contact="recommendationsUrl" target="_blank" rel="noopener noreferrer">Zobacz na LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a>
-            </figcaption>
-          </figure>
+              <p class="project__link"><a href="#" data-contact="recommendationsUrl" target="_blank" rel="noopener noreferrer">Zobacz na LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
+            </div>
+          </details>
         </div>
       </div>
     </section>
