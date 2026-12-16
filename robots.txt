@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://krzysztofkielb.pl/sitemap.xml
+Sitemap: https://krzysiek-kielb.github.io/sitemap.xml
