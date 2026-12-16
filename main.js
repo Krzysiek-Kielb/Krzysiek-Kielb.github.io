@@ -9,11 +9,12 @@
 
 const SITE = {
   siteUrl: "https://example.com",                      // PLACEHOLDER (set with scripts/set-domain.sh)
-  email: "hello@example.com",                          // PLACEHOLDER
-  phone: "+48 000 000 000",                            // PLACEHOLDER
-  linkedin: "https://linkedin.com/in/placeholder",     // PLACEHOLDER
+  email: "krzysztof.kielb1@gmail.com",
+  phone: "+48 691 866 460",
+  linkedin: "https://www.linkedin.com/in/krzysztof-kielb",
   github: "https://github.com/Krzysiek-Kielb",
-  recommendationLinkedin: "https://linkedin.com/in/placeholder", // PLACEHOLDER (Maciej Małek's profile)
+  recommendationsUrl: "https://www.linkedin.com/in/krzysztof-kielb/details/recommendations/",
+  courseYear: "2019",                                  // year of the Manual Tester course (timeline + courses)
 };
 
 (function () {
@@ -33,7 +34,7 @@ const SITE = {
         else el.href = value;
       }
       if (el.hasAttribute("data-contact-text")) {
-        el.textContent = value.replace(/^https?:\/\/(www\.)?/, "");
+        el.textContent = /^https?:\/\//.test(value) ? value.replace(/^https?:\/\/(www\.)?/, "") : value;
       }
     });
   }
@@ -341,7 +342,28 @@ const SITE = {
     else schedule();
   }
 
+  /* ---------- "Pokaż więcej" expander for long quotes (visible on small screens only, see CSS) ---------- */
+  function initQuotes() {
+    document.querySelectorAll("[data-quote]").forEach((fig) => {
+      const bq = fig.querySelector("blockquote");
+      if (!bq) return;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "quote__more";
+      btn.textContent = "Pokaż więcej";
+      btn.setAttribute("aria-expanded", "false");
+      btn.setAttribute("aria-controls", bq.id);
+      btn.addEventListener("click", () => {
+        const open = fig.classList.toggle("is-open");
+        btn.textContent = open ? "Pokaż mniej" : "Pokaż więcej";
+        btn.setAttribute("aria-expanded", String(open));
+      });
+      bq.after(btn);
+    });
+  }
+
   bindContacts();
+  initQuotes();
   initPhoto();
   initReveal();
   initCounters();

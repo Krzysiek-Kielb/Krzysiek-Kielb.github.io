@@ -29,7 +29,7 @@ Open the printed address (for example http://localhost:3000). Opening `index.htm
 
 ## Where to change contact data, photo and CV PDF
 
-- **Contact data:** the `SITE` object at the top of `main.js` (email, phone, LinkedIn, GitHub, and the LinkedIn profile of the recommendation author). Every contact link on the page is filled from there. Do not edit `siteUrl` by hand; use `scripts/set-domain.sh` (see below).
+- **Contact data:** the `SITE` object at the top of `main.js` (email, phone, LinkedIn, GitHub, the LinkedIn recommendations URL and the course year). Every contact link on the page is filled from there. Do not edit `siteUrl` by hand; use `scripts/set-domain.sh` (see below).
 - **Photo:** drop your photo into `assets/` as `photo.jpg` (portrait, about 800x1000). If the file is missing, a "KK" monogram is shown instead.
 - **CV PDF:** drop your latest CV into `assets/` named exactly `cv.pdf`. The "Pobierz CV" button points to `assets/cv.pdf`.
 - **Social preview image:** `assets/og.png` (1200x630) is already generated; replace it if you like.

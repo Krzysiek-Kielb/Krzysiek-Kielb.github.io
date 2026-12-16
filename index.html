@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Krzysztof Kiełb – QA Engineer | testy manualne aplikacji webowych i mobilnych</title>
-  <meta name="description" content="Krzysztof Kiełb, QA Engineer z Nałęczowa. Ponad 5 lat testów manualnych aplikacji webowych, mobilnych i SaaS, doświadczenie PM-a oraz praca z agentami AI z weryfikacją wyników.">
+  <meta name="description" content="Krzysztof Kiełb, QA Engineer. Ponad 5 lat testów manualnych aplikacji webowych, mobilnych i SaaS, doświadczenie PM-a oraz praca z agentami AI z weryfikacją wyników.">
   <meta name="theme-color" content="#0e0f0d">
   <meta name="color-scheme" content="dark">
 
@@ -149,9 +149,9 @@
             </summary>
             <div class="project__body">
               <dl>
-                <div><dt>Kontekst</dt><dd>Aplikacja mobile-first z subskrypcjami Stripe, czatem z automatycznym tłumaczeniem i udostępnianiem dokumentów, filtrami (zawód, lokalizacja, stawka godzinowa, zakwaterowanie) i czterema językami interfejsu. Zespół: sześciu deweloperów, projektant UI/UX i jeden tester (ja), około 8 miesięcy.</dd></div>
+                <div><dt>Kontekst</dt><dd>Aplikacja mobile-first z subskrypcjami Stripe, weryfikacją tożsamości użytkowników przez Stripe Identity, czatem z automatycznym tłumaczeniem i udostępnianiem dokumentów, filtrami (zawód, lokalizacja, stawka godzinowa, zakwaterowanie) i czterema językami interfejsu. Zespół: sześciu deweloperów, projektant UI/UX i jeden tester (ja), około 8 miesięcy.</dd></div>
                 <div><dt>Moja rola</dt><dd>Tester.</dd></div>
-                <div><dt>Co testowałem</dt><dd>Subskrypcje Stripe i blokowanie funkcji premium, wersje językowe i układ stron, kombinacje filtrów, stany wygasania ofert, weryfikację pracodawców, widoki mobilne.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Subskrypcje Stripe i blokowanie funkcji premium, weryfikację tożsamości użytkowników przez Stripe Identity, wersje językowe i układ stron, kombinacje filtrów, stany wygasania ofert, weryfikację pracodawców, widoki mobilne.</dd></div>
                 <div><dt>Wyzwanie</dt><dd>Kombinacje filtrów, cztery wersje językowe i stany ofert sprawdzane na widokach mobilnych.</dd></div>
               </dl>
               <!-- TODO: add one real example bug here (e.g. from filters, subscriptions or language versions). Do not invent. -->
@@ -170,7 +170,7 @@
               <dl>
                 <div><dt>Kontekst</dt><dd>Przegląd przepływu energii między panelami słonecznymi, siecią, magazynem energii, domem i samochodem; stan baterii; raporty dzienne, tygodniowe i miesięczne; powiadomienia push; objaśnienia trybu wyspowego. Aplikacja towarzyszy aplikacji webowej i korzysta z tego samego backendu.</dd></div>
                 <div><dt>Moja rola</dt><dd>Tester.</dd></div>
-                <div><dt>Co testowałem</dt><dd>iOS i Android na fizycznych urządzeniach, raporty, powiadomienia push, tryb wyspowy.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Urządzenia fizyczne Android i iOS, emulatory w Android Studio, TestFlight; raporty, powiadomienia push, tryb wyspowy.</dd></div>
                 <div><dt>Wyzwanie</dt><dd>Raporty, powiadomienia i tryb wyspowy sprawdzane na fizycznych urządzeniach z iOS i Androidem.</dd></div>
               </dl>
               <!-- TODO: add one real example bug here (e.g. a push notification or platform-specific issue). Do not invent. -->
@@ -187,9 +187,9 @@
             </summary>
             <div class="project__body">
               <dl>
-                <div><dt>Kontekst</dt><dd>Wyszukiwarka z filtrami, konta użytkowników, strefa architekta oraz formularz kontaktowy ze zgodami.</dd></div>
+                <div><dt>Kontekst</dt><dd>Wyszukiwarka z filtrami, konta użytkowników, strefa architekta oraz formularz kontaktowy ze zgodami. Serwis zawiera też system rezerwacji spotkań online, płatności subskrypcyjne oraz część aplikacji do zarządzania własnymi projektami (dla architektów).</dd></div>
                 <div><dt>Moja rola</dt><dd>PM i tester.</dd></div>
-                <div><dt>Co testowałem</dt><dd>Wyszukiwanie i filtry, rejestrację i logowanie, walidację formularzy i zgody.</dd></div>
+                <div><dt>Co testowałem</dt><dd>Wyszukiwanie i filtry, rejestrację i logowanie, walidację formularzy i zgody, proces rezerwacji spotkań, płatności subskrypcyjne, panel zarządzania projektami.</dd></div>
                 <div><dt>Wyzwanie</dt><dd>Walidacja formularzy i zgód oraz filtry wyszukiwarki w projekcie, w którym byłem jednocześnie PM-em i testerem.</dd></div>
               </dl>
               <p class="project__link"><a href="https://znaniarchitekci.pl" target="_blank" rel="noopener noreferrer">znaniarchitekci.pl <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
@@ -220,13 +220,13 @@
             <summary>
               <span class="project__type mono">Automatyzacja · poziom podstawowy</span>
               <h3>Testy E2E w Playwright + TypeScript</h3>
-              <span class="project__short">Automatyzacja procesu rezerwacji konsultacji, zbudowana z agentem AI i sprawdzona przeze mnie.</span>
+              <span class="project__short">Testy automatyczne procesu rezerwacji konsultacji, napisane w Playwright i TypeScript z pomocą agenta AI.</span>
               <span class="project__toggle" aria-hidden="true"></span>
             </summary>
             <div class="project__body">
               <dl>
-                <div><dt>Kontekst</dt><dd>Testy end-to-end procesu rezerwacji konsultacji. Zostały napisane z agentem AI, a ja je przeglądam i weryfikuję.</dd></div>
-                <div><dt>Moja rola</dt><dd>Autor scenariuszy i recenzent wyników.</dd></div>
+                <div><dt>Kontekst</dt><dd>Testy napisane w Playwright + TypeScript (z pomocą agenta AI), obejmujące proces rezerwacji konsultacji aż do przekazania do operatora płatności. Projekt zawiera też testy eksploracyjne i zgłoszenie błędu.</dd></div>
+                <div><dt>Moja rola</dt><dd>Tester: testy powstały z pomocą agenta AI, a ja je weryfikuję.</dd></div>
                 <div><dt>Poziom</dt><dd>Podstawy. Dopiero rozwijam się w automatyzacji i nie przedstawiam tego jako mojej głównej specjalizacji.</dd></div>
               </dl>
               <p class="project__link"><a href="https://github.com/Krzysiek-Kielb/e2e-portfolio" target="_blank" rel="noopener noreferrer">Repozytorium na GitHubie <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a></p>
@@ -308,7 +308,7 @@
           </li>
           <li class="card reveal">
             <h3>Testy mobilne</h3>
-            <p>Fizyczne urządzenia, emulatory i TestFlight.</p>
+            <p>Urządzenia fizyczne Android i iOS, emulatory w Android Studio, TestFlight.</p>
           </li>
           <li class="card reveal">
             <h3>Retesty po poprawkach</h3>
@@ -333,8 +333,8 @@
               <li>Scenariusze i przypadki testowe, kryteria akceptacji</li>
               <li>Raportowanie błędów, retesty</li>
               <li>Testy regresyjne, smoke, UAT</li>
-              <li>Testy mobilne (urządzenia fizyczne Android i iOS, emulatory, TestFlight)</li>
-              <li>Testowanie integracji i płatności (Stripe, PayU)</li>
+              <li>Testy mobilne (urządzenia fizyczne Android i iOS, emulatory w Android Studio, TestFlight)</li>
+              <li>Testowanie integracji i płatności (Stripe, Stripe Identity, PayU)</li>
               <li>Jira, ClickUp, Confluence</li>
               <li>Chrome DevTools</li>
               <li>Praca w zespole Agile</li>
@@ -365,11 +365,17 @@
           <h2 id="doswiadczenie-title">Doświadczenie zawodowe</h2>
         </div>
         <ol class="timeline">
+          <li class="timeline__item timeline__item--milestone reveal">
+            <p class="timeline__date mono"><span data-contact="courseYear" data-contact-text></span></p>
+            <h3>Kurs Manual Tester</h3>
+            <p class="timeline__org">Software Development Academy</p>
+            <p>Początek mojej drogi w IT.</p>
+          </li>
           <li class="timeline__item reveal">
-            <p class="timeline__date mono">08.2023 – 05.2026</p>
-            <h3>Project Manager | QA Engineer</h3>
-            <p class="timeline__org">Geeknauts</p>
-            <p>Testy manualne aplikacji webowych, mobilnych i SaaS oraz prowadzenie projektów jako PM.</p>
+            <p class="timeline__date mono">09.2020 – 01.2021</p>
+            <h3>QA Engineer</h3>
+            <p class="timeline__org">StudentNews.pl</p>
+            <p>Testy manualne i zgłaszanie błędów.</p>
           </li>
           <li class="timeline__item reveal">
             <p class="timeline__date mono">01.2021 – 08.2023</p>
@@ -378,34 +384,47 @@
             <p>Testy manualne, przypadki testowe i zgłaszanie błędów w zespole deweloperskim.</p>
           </li>
           <li class="timeline__item reveal">
-            <p class="timeline__date mono">09.2020 – 01.2021</p>
-            <h3>QA Engineer</h3>
-            <p class="timeline__org">StudentNews.pl</p>
-            <p>Testy manualne i zgłaszanie błędów.</p>
+            <p class="timeline__date mono">08.2023 – 05.2026</p>
+            <h3>Project Manager | QA Engineer</h3>
+            <p class="timeline__org">Geeknauts</p>
+            <p>Testy manualne aplikacji webowych, mobilnych i SaaS oraz prowadzenie projektów jako PM.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 9. REKOMENDACJA -->
-    <section class="section section--alt" id="rekomendacja" aria-labelledby="rekomendacja-title">
+    <!-- 9. REKOMENDACJE -->
+    <section class="section section--alt" id="rekomendacje" aria-labelledby="rekomendacje-title">
       <div class="container container--narrow">
         <div class="section__head reveal">
-          <p class="eyebrow"><span>09</span> Rekomendacja</p>
-          <h2 id="rekomendacja-title">Co mówi współpracownik</h2>
+          <p class="eyebrow"><span>09</span> Rekomendacje</p>
+          <h2 id="rekomendacje-title">Co mówią współpracownicy</h2>
         </div>
-        <figure class="quote reveal">
-          <blockquote lang="en">
-            <p>I had the pleasure of working with Krzysztof for 3 years, and I wholeheartedly recommend him as an outstanding QA Specialist. Krzysztof stands out for his exceptional attention to detail—he consistently caught critical bugs and subtle edge cases long before the code hit production. He prepared every issue report clearly and precisely, and whenever any doubts arose, he was always there to clarify requirements and keep things moving forward.</p>
-            <p>Beyond standard testing, Krzysztof excels in roles requiring a broader perspective and coordination. During a key integration project, he successfully combined the roles of QA and PM, serving as an effective communication hub between the client, the development team, and an external expert. He is not only a thorough and reliable Quality Engineer, but also a great team player who makes working under tight deadlines a breeze—thanks in no small part to his fantastic sense of humor. Any team would be lucky to have him!</p>
-          </blockquote>
-          <figcaption>
-            <strong>Maciej Małek</strong>, Software Developer
-            <span class="quote__sub">współpracował ze mną w tym samym zespole</span>
-            <!-- PLACEHOLDER: LinkedIn URL is set in SITE.recommendationLinkedin (main.js). -->
-            <a href="#" data-contact="recommendationLinkedin" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a>
-          </figcaption>
-        </figure>
+        <div class="quotes">
+          <figure class="quote reveal" data-quote>
+            <blockquote lang="pl" id="quote-pabian">
+              <p>Miałem przyjemność współpracować z Krzysztofem w Geeknauts. Krzysztof bardzo dobrze sprawdza się w obszarze QA. Jest dokładny, systematyczny i potrafi spojrzeć na produkt oczami użytkownika. Dodatkowym atutem Krzysztofa jest świetna atmosfera pracy, którą szerzy w zespole. :)</p>
+              <p>Doświadczenie w prowadzeniu projektów daje mu dodatkowy atut: rozumie szerszy kontekst, wie, co jest najważniejsze dla klienta i potrafi sensownie ustalić priorytety testów przed wdrożeniem. Do tego jest komunikatywny, odpowiedzialny i można na nim polegać.</p>
+              <p>Polecam Krzysztofa na stanowisko QA / testera.</p>
+            </blockquote>
+            <figcaption>
+              <strong>Piotr Pabian</strong>, CEO Geeknauts
+              <span class="quote__sub">bezpośredni przełożony Krzysztofa</span>
+              <a href="#" data-contact="recommendationsUrl" target="_blank" rel="noopener noreferrer">Zobacz na LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a>
+            </figcaption>
+          </figure>
+          <figure class="quote reveal" data-quote>
+            <blockquote lang="en" id="quote-malek">
+              <p>I had the pleasure of working with Krzysztof for 3 years, and I wholeheartedly recommend him as an outstanding QA Specialist. Krzysztof stands out for his exceptional attention to detail—he consistently caught critical bugs and subtle edge cases long before the code hit production. He prepared every issue report clearly and precisely, and whenever any doubts arose, he was always there to clarify requirements and keep things moving forward.</p>
+              <p>Beyond standard testing, Krzysztof excels in roles requiring a broader perspective and coordination. During a key integration project, he successfully combined the roles of QA and PM, serving as an effective communication hub between the client, the development team, and an external expert. He is not only a thorough and reliable Quality Engineer, but also a great team player who makes working under tight deadlines a breeze—thanks in no small part to his fantastic sense of humor. Any team would be lucky to have him!</p>
+            </blockquote>
+            <figcaption>
+              <strong>Maciej Małek</strong>, Software Developer
+              <span class="quote__sub">współpracował ze mną w tym samym zespole</span>
+              <a href="#" data-contact="recommendationsUrl" target="_blank" rel="noopener noreferrer">Zobacz na LinkedIn <span aria-hidden="true">↗</span><span class="visually-hidden">(otwiera się w nowej karcie)</span></a>
+            </figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -419,7 +438,7 @@
         <div class="grid grid--2">
           <div class="card reveal">
             <h3>Software Development Academy</h3>
-            <p>Kurs Manual Tester <span class="tag">ukończony</span></p>
+            <p>Kurs Manual Tester (<span data-contact="courseYear" data-contact-text></span>) <span class="tag">ukończony</span></p>
           </div>
           <div class="card reveal">
             <h3>Języki</h3>
@@ -466,7 +485,7 @@
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p>© Krzysztof Kiełb · QA Engineer · Nałęczów</p>
+      <p>© Krzysztof Kiełb · QA Engineer</p>
       <a href="#top">Na górę <span aria-hidden="true">↑</span></a>
     </div>
   </footer>

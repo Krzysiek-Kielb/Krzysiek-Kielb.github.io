@@ -320,7 +320,16 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
 .quote blockquote p { color: var(--text); }
 .quote figcaption { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); }
 .quote figcaption strong { color: var(--text); }
+.quotes { display: grid; gap: 20px; }
+.quote__more { display: none; margin-top: 12px; padding: 6px 0; background: none; border: 0; color: var(--gold); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.quote__more:hover { color: var(--gold-strong); }
 .quote__sub { display: block; margin: 2px 0 8px; font-size: 0.9375rem; }
+
+/* ---------- Timeline milestone (course) ---------- */
+.timeline__item--milestone h3 { font-size: 1.05rem; color: var(--muted); }
+.timeline__item--milestone .timeline__org { color: var(--muted); font-weight: 500; }
+.timeline__item--milestone::before { border-width: 1px; border-color: rgba(var(--gold-rgb), 0.5); }
+.timeline__item--milestone .timeline__date { color: rgba(var(--gold-rgb), 0.8); }
 
 /* ---------- Side block ---------- */
 .side { max-width: 640px; padding: 24px 26px; border: 1px dashed var(--border); border-radius: var(--radius); }
@@ -369,6 +378,8 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
   .skills__group { grid-template-columns: 1fr; }
 }
 @media (max-width: 620px) {
+  .js .quote:not(.is-open) blockquote { max-height: 11.5em; overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
+  .js .quote__more { display: inline-block; }
   body { font-size: 1rem; }
   .grid--3, .grid--2 { grid-template-columns: 1fr; }
   .brand__name { font-size: 0.95rem; }
