@@ -1,6 +1,6 @@
 # QA portfolio – Krzysztof Kiełb
 
-Single-page static portfolio (Polish copy): plain HTML + CSS + vanilla JS, no build step, no trackers.
+Single-page static portfolio (Polish copy): plain HTML + CSS + vanilla JS, no build step. The only analytics is privacy-friendly GoatCounter (no cookies, no banner); remove the `data-goatcounter` script at the end of `index.html` and `404.html` to disable it.
 All paths are relative, so it works both at a subpath (`https://<user>.github.io/portfolio/`) and at the root of a custom domain.
 
 ```

@@ -8,7 +8,7 @@
    ========================================================================== */
 
 const SITE = {
-  siteUrl: "https://example.com",                      // PLACEHOLDER (set with scripts/set-domain.sh)
+  siteUrl: "https://krzysztofkielb.pl",                      // PLACEHOLDER (set with scripts/set-domain.sh)
   email: "krzysztof.kielb1@gmail.com",
   phone: "+48 691 866 460",
   linkedin: "https://www.linkedin.com/in/krzysztof-kielb",
