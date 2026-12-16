@@ -14,7 +14,7 @@ const SITE = {
   linkedin: "https://www.linkedin.com/in/krzysztof-kielb",
   github: "https://github.com/Krzysiek-Kielb",
   recommendationsUrl: "https://www.linkedin.com/in/krzysztof-kielb/details/recommendations/",
-  courseYear: "2019",                                  // year of the Manual Tester course (timeline + courses)
+  courseYear: "2019",                                  // year of the Tester Oprogramowania course (timeline + courses)
 };
 
 (function () {
