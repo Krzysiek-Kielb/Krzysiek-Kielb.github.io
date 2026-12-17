@@ -112,7 +112,7 @@ const SITE = {
     const ctx = canvas.getContext("2d");
     if (!ctx) return;
 
-    const GLYPHS = ["X", "O", "S", "@", "8", "+", ".", "+", "X", "·", "8", "O", ".", "S"];
+    const GLYPHS = ["X", "O", "S", "@", "8", "+", ".", "+", "X", "·", "8", "O", ".", "S", "#", "$"];
     const GOLD = "230,185,77";
     const HOT = "255,226,140";
     const touchLike = window.matchMedia("(hover: none), (pointer: coarse)");
@@ -205,7 +205,7 @@ const SITE = {
       const ts = t / 1000;
       // Soft diagonal streak that drifts across the grid; glyphs inside it glow and change.
       const L = w * 0.8 + h * 0.6;
-      const streakPos = reduceMotion.matches ? 0.55 * L : (((ts * 0.04) % 1.5) - 0.25) * L;
+      const streakPos = reduceMotion.matches ? 0.55 * L : (((ts * 0.04 + 0.2) % 1.5) - 0.25) * L; // +0.2: start already near the left edge, no idle wait
       const streakW = L * 0.1;
       for (let r = 0; r < rows; r++) {
         for (let c = 0; c < cols; c++) {
@@ -342,9 +342,89 @@ const SITE = {
     else schedule();
   }
 
+  // Cursor trail below the hero: glyphs from the hero grid spawn at the pointer and shrink away.
+  function initCursorTrail() {
+    const hero = document.querySelector(".hero");
+    if (!hero || reduceMotion.matches) return;
+    if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+    const GLYPHS = ["X", "O", "S", "@", "8", "+", "0", "X", "O", "S", "#", "$"];
+    const canvas = document.createElement("canvas");
+    canvas.className = "cursor-trail";
+    canvas.setAttribute("aria-hidden", "true");
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext("2d");
+    if (!ctx) return;
+
+    const LIFE = 900;      // ms
+    const MAX_SIZE = 22;   // px at spawn
+    const STEP = 20;       // px of pointer travel per glyph
+    const MAX_PARTS = 60;
+    const family = getComputedStyle(document.documentElement).getPropertyValue("--mono") || "monospace";
+    let w = 0, h = 0;
+    let heroVisible = true;
+    let parts = [];
+    let last = null;
+    let raf = 0;
+
+    function resize() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth;
+      h = window.innerHeight;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+    }
+
+    function frame(now) {
+      ctx.clearRect(0, 0, w, h);
+      parts = parts.filter((p) => now - p.t < LIFE);
+      for (const p of parts) {
+        const k = 1 - (now - p.t) / LIFE; // 1 -> 0
+        const size = MAX_SIZE * k * p.s;
+        if (size < 1.5) continue;
+        ctx.font = "600 " + size.toFixed(1) + "px " + family;
+        ctx.fillStyle = "rgba(230,185,77," + (0.85 * k).toFixed(3) + ")";
+        ctx.fillText(p.g, p.x, p.y + (1 - k) * 10); // drifts down slightly while shrinking
+      }
+      raf = parts.length ? requestAnimationFrame(frame) : 0;
+    }
+
+    function spawn(x, y) {
+      parts.push({
+        x: x + (Math.random() - 0.5) * 10,
+        y: y + (Math.random() - 0.5) * 10,
+        g: GLYPHS[Math.floor(Math.random() * GLYPHS.length)],
+        s: 0.7 + Math.random() * 0.5,
+        t: performance.now()
+      });
+      if (parts.length > MAX_PARTS) parts.shift();
+      if (!raf) raf = requestAnimationFrame(frame);
+    }
+
+    window.addEventListener("pointermove", (e) => {
+      if (e.pointerType !== "mouse" || heroVisible) { last = null; return; }
+      if (last && Math.hypot(e.clientX - last.x, e.clientY - last.y) < STEP) return;
+      last = { x: e.clientX, y: e.clientY };
+      spawn(e.clientX, e.clientY);
+    }, { passive: true });
+
+    // Inside the hero the canvas grid handles the cursor; below it the trail takes over.
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver((entries) => {
+        heroVisible = entries[0].intersectionRatio > 0.5;
+      }, { threshold: [0, 0.5, 1] }).observe(hero);
+    }
+    window.addEventListener("resize", resize);
+    resize();
+  }
+
   bindContacts();
   initPhoto();
   initReveal();
   initCounters();
   initHero();
+  initCursorTrail();
 })();

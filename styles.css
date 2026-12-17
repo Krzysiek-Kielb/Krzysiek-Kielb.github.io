@@ -387,3 +387,17 @@ h3 { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* Cursor trail shown below the hero (see initCursorTrail in main.js) */
+.cursor-trail {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 40;
+}
+
+/* Online courses list inside the "Kursy" card */
+.course-sub { margin: 18px 0 8px; font-size: 0.95rem; color: var(--gold); font-weight: 600; }
+.course-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
