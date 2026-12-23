@@ -159,7 +159,9 @@ a:hover { color: var(--gold-strong); }
   color: var(--gold);
   line-height: 1.1;
 }
-.hero__lead { max-width: 46ch; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--muted); margin-bottom: 2em; }
+.hero__lead { max-width: 46ch; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--muted); margin-bottom: 1.1em; }
+.hero__meta { margin: 0 0 1.6em; }
+.hero__meta .mono { display: inline-block; border: 1px solid var(--border); border-radius: 999px; padding: 4px 12px; color: var(--muted); }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .hero__scroll {
   position: absolute; left: 50%; bottom: 24px; transform: translateX(-50%);
